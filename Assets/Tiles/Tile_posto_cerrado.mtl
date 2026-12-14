@@ -2,11 +2,11 @@
 # www.blender.org
 
 newmtl tile_mat
-Ns 0.000000
-Ka 1.000000 1.000000 1.000000
-Ks 0.000000 0.000000 0.000000
+Ns 5.000000
+Ka 0.200000 0.200000 0.200000
+Ks 0.020000 0.020000 0.020000
 Ke 0.000000 0.000000 0.000000
 Ni 1.500000
 d 1.000000
 illum 1
-map_Kd C:/Users/pauli/OneDrive/Documentos/Univali/26_2/BoardGames/M3/BordGameNorte/Vita_TTS/Tiles/tiles.png
+map_Kd tiles.png
